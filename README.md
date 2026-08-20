@@ -2,13 +2,13 @@
 <p align="center"><b>Biotechnology background — building software for lab and biomedical data</b><br>Houston, TX</p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,git,github,bash" />
+<img src="https://skillicons.dev/icons?i=python,git,github" />
 </p>
 
 ---
 
 **Background**
-- BSc Biotechnology — Ain Shams University, Cairo
+- BSc Agricultural Biotechnology — Ain Shams University, Cairo
 - Clinical diagnostics lab: UA, UTI cultures, toxicology, CBC, HbA1c
 
 **Focus**
