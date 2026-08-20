@@ -8,7 +8,7 @@
 ---
 
 **Background**
-- BSc Agricultural Biotechnology — Ain Shams University, Cairo
+- BSc Biotechnology — Ain Shams University, Cairo
 - Clinical diagnostics lab: UA, UTI cultures, toxicology, CBC, HbA1c
 
 **Focus**
