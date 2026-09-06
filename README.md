@@ -1,22 +1,35 @@
-# Hi, I'm Hamza 👋
+# Hamza Ahmed
 
-Clinical laboratory technologist in Houston, TX, working in molecular diagnostics — and building computational biology skills alongside the bench work.
+Clinical laboratory technologist in Houston, TX. I work in diagnostics and build computational biology skills alongside the bench work.
 
-**At the bench:** DNA/RNA extraction (Thermo KingFisher and manual), multiplex qRT-PCR, and automated analyzers across molecular, hematology, chemistry, and urinalysis benches in a CLIA-regulated lab. Previously a QC analyst in a cGMP pharmaceutical environment.
+## Laboratory
 
-**On the keyboard:** Python and R for sequencing and laboratory data — FASTQ quality control, read trimming, sequence alignment, and differential gene-expression analysis.
+Molecular, hematology, chemistry, and urinalysis testing in a CLIA-regulated clinical lab. Nucleic acid extraction, qPCR, and automated analyzers. I also train new staff on lab procedures. Previously a quality control analyst in a cGMP pharmaceutical environment.
 
-B.S. in Biotechnology, Ain Shams University.
+## Computational
 
-### 🛠️ Tools
+Python for sequencing and laboratory data. Sequence quality control, read processing, genome-scale sequence analysis, and gene expression analysis.
 
-`Python` · `Biopython` · `Pandas` · `NumPy` · `Matplotlib`
-`R` · `Bioconductor` · `ggplot2`
-`Bash / Linux` · `SQL` · `Git`
-`FastQC` · `Trimmomatic` · `Bowtie2` · `BLAST`
+## Education
 
-### 📫 Contact
+B.S. in Biotechnology, Ain Shams University, 2025.
 
-- 📧 hamzasobhey1@gmail.com
-- 💼 [linkedin.com/in/hamza-ahmed-bio](https://www.linkedin.com/in/hamza-ahmed-bio)
-- 📍 Houston, TX
+## Tools
+
+Python, Biopython, pandas, NumPy, Matplotlib
+
+R, ggplot2
+
+Git, Bash, FastQC
+
+## Interests
+
+Genomics, sequence analysis, and applying computation to biological research questions.
+
+## Contact
+
+Email: hamzasobhey1@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/hamza-ahmed-bio
+
+Location: Houston, TX
