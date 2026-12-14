@@ -1,55 +1,45 @@
 # Hamza Ahmed
 
-Incoming M.S. student in Biomedical Informatics at UTHealth Houston, with a research focus in bioinformatics, cancer genomics, pharmacogenomics, and computational drug discovery.
+**Cancer genomics · Single-cell transcriptomics · Pharmacogenomics**  
+Houston, Texas · [LinkedIn](https://www.linkedin.com/in/hamza-ahmed-bio/) · [Email](mailto:hamzasobhey1@gmail.com)
 
-I am a biotechnology graduate and clinical laboratory technologist interested in using genomic data, statistical methods, and machine learning to investigate disease biology and drug response.
+I work in molecular diagnostics in Houston. At the bench, I investigate specimen quality and troubleshoot multiplex qRT-PCR assays. My computational work asks how much gene expression tells us about drug response, tumor biology, and survival.
 
-## Education
+I’m interested in research assistant positions and collaborations in computational biology, precision oncology, and drug discovery.
 
-- **UTHealth Houston | McWilliams School of Biomedical Informatics**  
-  M.S. in Biomedical Informatics, Research Track | May 2027 start, planned graduation in 2028  
-  Research focus: Bioinformatics and Computational Biology
-- **Ain Shams University, Cairo, Egypt**  
-  Bachelor's degree in Biotechnology, 2025
+## Selected research
 
-## Selected research portfolio
+| Study | Main finding | Evidence |
+| --- | --- | --- |
+| [Erlotinib response prediction](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction) | On 141 held-out cancer cell lines, a gene expression model reduced prediction error (RMSE) by **16%** compared with a tissue-only model. | [Model comparison](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction/blob/main/results/figures/03_test_error.png) · [Notebook](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction/blob/main/Erlotinib_Response_Study.ipynb) |
+| [Single-cell lung cancer analysis](https://github.com/HamzaAhmed-bio/single-cell-lung-cancer) | Across **10 paired donors**, four of five immune composition comparisons differed between tumor and non-tumor lung after multiple-testing correction. | [Paired comparisons](https://github.com/HamzaAhmed-bio/single-cell-lung-cancer/blob/main/figures/03_paired_immune.png) · [Validation](https://github.com/HamzaAhmed-bio/single-cell-lung-cancer/blob/main/validation_notes.md) |
+| [Lung adenocarcinoma and survival](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival) | All **10 candidate genes** replicated in direction in an independent cohort. None met the corrected significance threshold for survival in either cohort. | [Study summary](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival/blob/main/Research_Summary.md) · [Survival estimates](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival/blob/main/results/figures/05_survival_forest.png) |
 
-| Project | Research focus and methods |
-| --- | --- |
-| [Lung Adenocarcinoma: Expression and Survival Analysis](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival) | TCGA and GEO, paired RNA-seq analysis, PyDESeq2, pathway enrichment, Kaplan-Meier and Cox regression. Includes negative survival findings and external expression replication. |
-| [Erlotinib Drug Response Prediction](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction) | GDSC2 and gene expression data from 701 cancer cell lines. Elastic Net, Random Forest, grouped cross-validation and held-out evaluation. |
-| [Single-Cell Lung Cancer Analysis](https://github.com/HamzaAhmed-bio/single-cell-lung-cancer) | 80,576 cells from 10 paired donors, using R, Seurat, edgeR pseudobulk analysis, pathway enrichment and sensitivity analyses. |
-
-These exploratory portfolio studies use public datasets and include AI-assisted code, analysis and documentation. The repositories provide methods, source attribution, reproducibility instructions, results and limitations. They are not peer-reviewed publications or clinically validated tools.
+These exploratory studies use public data and AI-assisted code, analysis, and documentation. Each repository includes methods, results, and limitations. The studies have no clinical validation.
 
 ## Open-source contributions
 
-- [Scanpy #4404](https://github.com/scverse/scanpy/pull/4404): Fix for zero-count genes or cells in Pearson residual normalization. **Merged.**
-- [AnnData #2689](https://github.com/scverse/anndata/pull/2689): Proposed fix for NumPy ufunc result semantics in ArrayView, with regression tests. Closed without merge.
+[**Scanpy #4404**](https://github.com/scverse/scanpy/pull/4404) · Merged November 2026  
+Fixed a numerical error in Pearson residual normalization for zero-count genes and cells. All 99 new regression cases failed before the fix and passed afterward.
 
-## Additional projects
+[**AnnData #2689**](https://github.com/scverse/anndata/pull/2689) · Closed without merge  
+Proposed a fix for NumPy scalar results and in-place operations on array views, with 28 regression tests.
 
-- [RNA-seq Differential Expression](https://github.com/HamzaAhmed-bio/rnaseq-differential-expression): Gene expression analysis with PyDESeq2 and multiple-testing correction.
-- [FASTQ Quality Control Toolkit](https://github.com/HamzaAhmed-bio/fastq-qc-toolkit): Python tools for read parsing, Phred scores, quality profiling and trimming.
+## A closer look at the lung cancer study
 
-## Technical toolkit
+<a href="https://github.com/HamzaAhmed-bio/single-cell-lung-cancer/blob/main/Research_Summary.md"><img src="https://raw.githubusercontent.com/HamzaAhmed-bio/single-cell-lung-cancer/main/figures/08_umap_labels.png" width="620" alt="Seurat UMAP of 30,000 lung cells colored by the original study’s eight broad cell labels"></a>
 
-- **Programming:** Python, R, Git, Unix command line
-- **Bioinformatics:** Biopython, PyDESeq2, Seurat, edgeR, Bioconductor, FastQC
-- **Data science:** pandas, NumPy, scikit-learn, tidyverse, ggplot2
-- **Research methods:** RNA-seq, differential expression, single-cell analysis, survival analysis, statistical modeling, machine learning and reproducible workflows
+The map shows a balanced subset of 30,000 cells from GSE131907, colored by the original authors’ annotations. The composition analysis used all 80,576 retained cells. I compared tumor and non-tumor tissue within each donor to account for differences between people.
 
-## Laboratory experience
+## Tools and training
 
-Clinical diagnostic testing, nucleic acid extraction, multiplex qRT-PCR, automated instrumentation, quality control and troubleshooting. Previous experience in pharmaceutical quality control.
+- **Python** · pandas, NumPy, scikit-learn, PyDESeq2, Biopython
+- **R** · Seurat, edgeR, Bioconductor, tidyverse, ggplot2
+- **Additional work** · [FASTQ quality control](https://github.com/HamzaAhmed-bio/fastq-qc-toolkit) · [RNA-seq differential expression](https://github.com/HamzaAhmed-bio/rnaseq-differential-expression)
+- **Laboratory** · DNA and RNA extraction, multiplex qRT-PCR, automated analyzers, clinical and pharmaceutical quality control
 
-## Research interests
+**UTHealth Houston, McWilliams School of Biomedical Informatics**  
+M.S. in Biomedical Informatics, Research Track · Admitted for May 2027 · Expected graduation in 2028
 
-Cancer genomics | Pharmacogenomics | Transcriptomics | Multi-omics | Precision oncology | AI-driven drug discovery
-
-Interested in research collaboration and research assistant opportunities in computational biology and bioinformatics.
-
-## Contact
-
-- Email: [hamzasobhey1@gmail.com](mailto:hamzasobhey1@gmail.com)
-- LinkedIn: [Hamza Ahmed](https://www.linkedin.com/in/hamza-ahmed-bio)
+**Ain Shams University, Cairo**  
+B.Sc. in Agricultural Sciences, Agricultural Biotechnology · 2025
