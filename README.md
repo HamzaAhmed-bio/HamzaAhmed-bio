@@ -1,7 +1,7 @@
 # Hamza Ahmed
 
 **Cancer genomics · Single-cell transcriptomics · Pharmacogenomics**  
-Houston, Texas · [LinkedIn](https://www.linkedin.com/in/hamza-ahmed-bio/) · [Email](mailto:hamzasobhey1@gmail.com)
+Houston, Texas
 
 I work in molecular diagnostics in Houston. At the bench, I investigate specimen quality and troubleshoot multiplex qRT-PCR assays. My computational work asks how much gene expression tells us about drug response, tumor biology, and survival.
 
